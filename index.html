@@ -41,6 +41,113 @@ html[data-theme="light"] .nav-shell{background:#ffffffd9;border-color:#087bd126;
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 </style>
+<style id="mobile-responsive-repair">
+/* Mobile-first repair layer: keeps the desktop design intact. */
+*,*::before,*::after{box-sizing:border-box}
+html{width:100%;max-width:100%;overflow-x:clip;-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+body{width:100%;max-width:100%;overflow-x:clip;min-width:0}
+img,svg,canvas,video{max-width:100%}
+button,a,input,textarea,select{touch-action:manipulation}
+@media (max-width: 900px){
+ .page-shell{width:min(100% - 36px,760px)}
+ .nav-shell{gap:8px}.site-nav{gap:2px}.nav-link{font-size:12px;padding-inline:8px}
+ .hero-section{grid-template-columns:minmax(0,1fr) minmax(220px,.72fr);gap:16px}
+ .profile-orb{max-width:100%}
+ .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .about-grid,.resume-grid,.contact-grid,.skill-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width: 650px){
+ html,body{width:100%;overflow-x:clip}
+ html{scroll-padding-top:76px}
+ body{font-size:15px;line-height:1.6}
+ .site-header{position:sticky;top:0;left:auto;right:auto;width:100%;padding:8px 10px;z-index:1000;transform:none!important}
+ .nav-shell{width:100%;min-height:56px;padding:7px 9px;gap:7px;display:flex;align-items:center}
+ .brand{font-size:14px;white-space:nowrap;flex:0 0 auto}
+ .brand-icon{width:30px;height:30px;flex:0 0 auto}
+ .nav-tools{gap:6px;flex:0 0 auto}
+ .theme-switch{width:34px;height:34px}
+ .lang-trigger{height:34px;min-width:42px;padding:0 6px}
+ .hire-button{margin-left:auto;padding:9px 10px;font-size:11px;white-space:nowrap}
+ .menu-button{display:flex!important;flex:0 0 36px;width:36px;height:36px;align-items:center;justify-content:center;gap:5px;border-radius:10px;z-index:1002}
+ .site-nav{position:absolute!important;top:calc(100% + 5px)!important;left:0!important;right:0!important;width:100%;max-height:calc(100dvh - 85px);overflow-y:auto;display:none;flex-direction:column;align-items:stretch;padding:8px;background:rgba(10,16,29,.98);border:1px solid rgba(148,163,184,.24);border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.35);backdrop-filter:blur(14px)}
+ .site-nav.open{display:flex!important}
+ .site-nav li,.site-nav a{width:100%;min-height:42px}
+ .nav-link{display:flex;align-items:center;padding:10px 12px;font-size:14px}
+ .page-shell{width:calc(100% - 32px)!important;max-width:560px;margin-inline:auto;padding:24px 0 48px!important}
+ .hero-section{display:flex!important;flex-direction:column;align-items:stretch;gap:22px;padding:25px 0 34px;min-height:0}
+ .hero-copy{width:100%;min-width:0}
+ .availability-pill{display:inline-flex;align-items:center;max-width:100%;font-size:11px;line-height:1.4;padding:8px 11px;white-space:normal}
+ .hero-copy h1{font-size:clamp(35px,9.2vw,48px)!important;line-height:1.12;letter-spacing:-.045em;margin:17px 0 10px;overflow-wrap:anywhere}
+ .hero-role{font-size:clamp(17px,5vw,21px);height:auto;min-height:30px;line-height:1.35}
+ .hero-bio{font-size:14px!important;line-height:1.75;margin:15px 0 20px;max-width:62ch}
+ .hero-actions{display:flex;flex-wrap:wrap;gap:9px}
+ .button-primary,.button-glass{min-height:42px;display:inline-flex;align-items:center;justify-content:center;padding:10px 13px;font-size:12px;border-radius:11px}
+ .profile-orb{width:min(78vw,285px)!important;height:min(78vw,285px)!important;min-height:220px;margin:0 auto;scale:1!important;flex:0 0 auto}
+ .profile-photo{max-width:70%;max-height:70%}
+ .stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:4px}
+ .stat-card{min-width:0;min-height:92px;padding:15px 10px;display:flex;align-items:center;justify-content:center;gap:5px}
+ .stat-card strong{font-size:clamp(23px,7vw,30px);line-height:1.1}
+ .stat-card span{font-size:11px;line-height:1.35;text-align:center;overflow-wrap:anywhere}
+ .content-section{margin-top:52px;scroll-margin-top:82px}
+ .section-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:20px}
+ .section-top h2{font-size:clamp(25px,7vw,32px);line-height:1.15}
+ .section-top p,.section-subtitle{font-size:13px;line-height:1.6}
+ .project-grid{grid-template-columns:minmax(0,1fr)!important;gap:14px}
+ .project-card{width:100%;min-width:0;padding:16px;border-radius:16px}
+ .project-meta h2,.project-meta h3{font-size:16px;line-height:1.35}
+ .project-card>p{font-size:13px;line-height:1.65;min-height:0}
+ .project-tags,.tech-tags{display:flex;flex-wrap:wrap;gap:6px}
+ .project-tags span,.tech-tags span{font-size:10px}
+ .page-heading{width:100%;margin:12px auto 26px;text-align:left}
+ .page-heading h1{font-size:clamp(30px,8vw,39px);line-height:1.15;overflow-wrap:anywhere}
+ .page-heading p{font-size:14px;line-height:1.65}
+ .about-grid,.resume-grid,.contact-grid,.skill-category-grid{grid-template-columns:minmax(0,1fr)!important;gap:14px}
+ .span-two{grid-column:auto!important}
+ .content-card{min-width:0;padding:18px;border-radius:16px}
+ .content-card h2,.content-card h3{font-size:18px;line-height:1.35}
+ .content-card p,.content-card li{font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+ .interest-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .interest-card{min-width:0;padding:13px}
+ .interest-card h3{font-size:13px;line-height:1.35}
+ .interest-card p{font-size:11px;line-height:1.5}
+ .timeline-list{padding-left:18px}
+ .timeline-card{padding:15px;min-width:0}
+ .timeline-card h3{font-size:15px;line-height:1.4}
+ .timeline-card p{font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+ .physics-frame{height:260px;max-width:100%;overflow:hidden;touch-action:pan-y}
+ #physicsCanvas{width:100%;height:100%;display:block}
+ .skill-summary,.skill-category,.resume-preview{min-width:0;max-width:100%;overflow-wrap:anywhere}
+ .skill-row{gap:8px}
+ .skill-row span,.skill-row strong{font-size:12px}
+ .contact-grid{gap:14px}
+ .contact-form-card input,.contact-form-card textarea,.contact-form-card select{width:100%;max-width:100%;min-height:44px;font-size:16px}
+ .contact-form-card textarea{min-height:130px}
+ .contact-form-card button{min-height:44px}
+ .footer-inner{width:calc(100% - 32px);min-height:0;padding:22px 0;align-items:flex-start;flex-direction:column;gap:15px}
+ .footer-socials{display:flex;flex-wrap:wrap;gap:8px}
+ .footer-socials a{font-size:11px;padding:9px 10px}
+ .scroll-top{width:42px;height:42px;right:13px;bottom:13px}
+ .settings-list{padding:14px}
+ .setting-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 2px}
+ .setting-row>div{min-width:0}
+ .location-card{height:145px}
+ .lang-dropdown{z-index:1100}
+ .cursor-dot,.cursor-outline,.mouse-trail-dot{display:none!important}
+ .reveal{opacity:1!important;transform:none!important;filter:none!important}
+ .glass,.glass-strong,.site-nav{backdrop-filter:blur(10px)}
+}
+@media (max-width:380px){
+ .brand{font-size:12px}.brand-icon{width:27px;height:27px}
+ .hire-button{font-size:10px;padding:8px}
+ .nav-tools{gap:4px}.theme-switch{width:31px;height:31px}.lang-trigger{min-width:38px}
+ .page-shell{width:calc(100% - 26px)!important}
+ .hero-copy h1{font-size:34px!important}
+ .hero-actions>*{flex:1 1 auto}
+ .interest-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+</style>
 </head>
 <body><header class="site-header" id="siteHeader"><nav class="glass nav-shell" aria-label="Main navigation">
     <a class="brand" href="#home" aria-label="Dhruv Prajapati home"><span class="brand-icon">&lt;/&gt;</span><span>Dhruv<b>.dev</b></span></a>
@@ -344,6 +451,15 @@ html[data-theme="light"] .nav-shell{background:#ffffffd9;border-color:#087bd126;
 })();
 </script>
 <style>.static-page-anchor{scroll-margin-top:110px}.static-page-anchor+.static-page-anchor{margin-top:4rem}.site-nav a[href^="#"]{scroll-behavior:smooth}</style>
-<script>document.addEventListener('DOMContentLoaded',function(){var form=document.querySelector('.contact-form-card form');if(!form)return;form.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(form),subject=encodeURIComponent('Portfolio enquiry from '+(d.get('name')||'')),body=encodeURIComponent('From: '+(d.get('name')||'')+'\nEmail: '+(d.get('email')||'')+'\n\n'+(d.get('message')||''));window.location.href='mailto:dhruvpprajapati2007@gmail.com?subject='+subject+'&body='+body;});});</script></body>
+<script>document.addEventListener('DOMContentLoaded',function(){var form=document.querySelector('.contact-form-card form');if(!form)return;form.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(form),subject=encodeURIComponent('Portfolio enquiry from '+(d.get('name')||'')),body=encodeURIComponent('From: '+(d.get('name')||'')+'\nEmail: '+(d.get('email')||'')+'\n\n'+(d.get('message')||''));window.location.href='mailto:dhruvpprajapati2007@gmail.com?subject='+subject+'&body='+body;});});</script><script id="mobile-menu-repair">
+document.addEventListener('DOMContentLoaded',function(){
+ const button=document.getElementById('menuButton'),nav=document.getElementById('siteNav');
+ if(!button||!nav)return;
+ button.setAttribute('aria-controls','siteNav');
+ button.addEventListener('click',function(){const open=nav.classList.contains('open');button.setAttribute('aria-expanded',String(open));});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'){nav.classList.remove('open');button.classList.remove('open');button.setAttribute('aria-expanded','false');}});
+});
+</script>
+</body>
 </html>
 
